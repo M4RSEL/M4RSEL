@@ -21,4 +21,4 @@ WhatsApp multi-device bot ("Mika") with economy system, gacha pulls & inventory,
 ## Elsewhere
 
 - Blog: https://m4rsel.blogspot.com
-- TikTok: Marcel Nouzen
+- TikTok: [Marcel Nouzen](https://www.tiktok.com/@marselvillain4)
