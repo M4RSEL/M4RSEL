@@ -1,3 +1,5 @@
+<img src="avatar.jpg" width="160" align="right" alt="M4RSEL NOUZEN">
+
 # M4RSEL NOUZEN
 
 Also known as **M4RSEL** (coder name) and **Marcel Nouzen** on TikTok ([@marselvillain4](https://www.tiktok.com/@marselvillain4)).
