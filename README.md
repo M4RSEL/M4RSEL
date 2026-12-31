@@ -1,6 +1,6 @@
-# M4RSEL (Marcel Nouzen)
+# M4RSEL NOUZEN
 
-Also known as **Marcel Nouzen** on TikTok.
+Also known as **M4RSEL** (coder name) and **Marcel Nouzen** on TikTok ([@marselvillain4](https://www.tiktok.com/@marselvillain4)).
 
 Game developer & bot builder from Indonesia.
 
