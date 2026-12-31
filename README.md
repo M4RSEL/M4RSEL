@@ -1,4 +1,6 @@
-# M4RSEL
+# M4RSEL (Marcel Nouzen)
+
+Also known as **Marcel Nouzen** on TikTok.
 
 Game developer & bot builder from Indonesia.
 
